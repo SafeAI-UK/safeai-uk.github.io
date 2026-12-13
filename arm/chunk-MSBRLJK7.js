@@ -1,0 +1,1 @@
+import{a as e,b as s}from"./chunk-RFJHOA6Z.js";function g(n,r,t){let o={};for(let i of new Intl.DateTimeFormat("en-GB",s(e({},t),{timeZone:r})).formatToParts(new Date(n)))o[i.type]=i.value;return o}function u(n,r){let t=g(n,r,{hour:"2-digit",minute:"2-digit",hourCycle:"h23"});return`${t.hour}:${t.minute}`}export{g as a,u as b};
