@@ -1,0 +1,1 @@
+import{sb as a}from"./chunk-6U7B2BVD.js";function b(r,i,s){let e=a(i,s,{year:"numeric",month:"2-digit",day:"2-digit"}),t=new Date(`${r}T00:00:00Z`);return t.setUTCDate(t.getUTCDate()+7),`${e.year}-${e.month}-${e.day}`>=t.toISOString().slice(0,10)}var g="Manager feedback",n=class{};export{b as a,g as b,n as c};
